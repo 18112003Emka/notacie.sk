@@ -1,0 +1,1 @@
+# notacie.sk
